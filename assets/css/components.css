@@ -1,0 +1,210 @@
+
+/* ===================== */
+/* ====== Artikel Card Vertical ====== */
+/* ===================== */
+.artikel-card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+    margin-bottom: 24px;
+    transition: transform 0.2s ease;
+  }
+  
+  .artikel-card:hover {
+    transform: translateY(-4px);
+  }
+  
+  .artikel-card img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 12px 12px 0 0;
+  }
+  
+  .artikel-card h4 {
+    font-size: clamp(1.2em, 2.2vw, 1.5em);
+    margin: 12px 18px 6px;
+    font-weight: bold;
+    color: #b30000;
+  }
+  
+  .artikel-card p {
+    font-size: clamp(0.95em, 1.8vw, 1.05em);
+    margin: 0 18px 18px;
+    color: #333;
+  }
+  
+  /* ===================== */
+  /* ====== Artikel Card Horizontal ====== */
+  /* ===================== */
+  .artikel-hcard {
+    display: flex;
+    gap: 16px;
+    padding: 16px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    margin-bottom: 24px;
+    align-items: flex-start;
+    transition: 0.2s ease;
+  }
+  
+  .artikel-hcard:hover {
+    transform: translateY(-3px);
+  }
+  
+  .artikel-hcard-img img {
+    width: 140px;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+  }
+  
+  .artikel-hcard-content {
+    flex: 1;
+  }
+  
+  .artikel-hcard-content h5 {
+    font-size: 1.15em;
+    margin: 0 0 10px;
+    color: #b30000;
+    font-weight: 700;
+  }
+  
+  .artikel-hcard-content p {
+    font-size: 0.95em;
+    color: #444;
+    margin: 0 0 12px;
+  }
+  
+  .artikel-hcard-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 0.85em;
+    color: #777;
+  }
+  
+  .artikel-hcard-meta i {
+    margin-right: 6px;
+  }
+  
+  /* ===================== */
+  /* ====== Section Title ====== */
+  /* ===================== */
+  .section-title {
+    margin: 24px 0 14px;
+    font-weight: bold;
+    font-size: clamp(1.2em, 2vw, 1.6em);
+    color: #b30000;
+  }
+  
+  /* ===================== */
+  /* ====== Carousel Caption on Hover ====== */
+  /* ===================== */
+  .custom-carousel-caption {
+    position: absolute;
+    bottom: -100%;
+    left: 0;
+    right: 0;
+    background: rgba(179, 0, 0, 0.85); /* red theme */
+    color: #fff;
+    padding: 14px 22px;
+    transition: all 0.4s ease-in-out;
+    border-radius: 0 0 12px 12px;
+  }
+  
+  .carousel-item:hover .custom-carousel-caption {
+    bottom: 0;
+  }
+  
+  .custom-carousel-caption h5 {
+    font-size: clamp(1.1em, 2vw, 1.4em);
+    margin: 0;
+    font-weight: bold;
+  }
+  
+  /* ===================== */
+  /* ====== Buttons ====== */
+  /* ===================== */
+  .btn-sm {
+    font-size: 0.85em;
+    padding: 6px 14px;
+    border-radius: 4px;
+    background: #b30000;
+    color: #fff;
+    border: none;
+    font-weight: 600;
+    transition: 0.2s ease;
+  }
+  
+  .btn-sm:hover {
+    background: #990000;
+  }
+  
+  /* ===================== */
+  /* ====== Sidebar Search ====== */
+  .sidebar input[type="text"] {
+    width: 100%;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 0.95em;
+  }
+  
+  /* ===================== */
+  /* ====== Responsive ====== */
+  @media (max-width: 768px) {
+    .artikel-card img,
+    .pengumuman-img {
+      aspect-ratio: 16 / 10;
+    }
+  
+    .artikel-hcard {
+      flex-direction: column;
+      padding: 14px;
+    }
+  
+    .artikel-hcard-img img {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      height: auto;
+    }
+  
+    .artikel-hcard-meta {
+      flex-direction: column;
+      gap: 6px;
+    }
+  
+    .custom-carousel-caption {
+      padding: 12px 16px;
+    }
+  }
+  .carousel-inner img {
+    object-fit: cover;
+    max-height: 420px;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+  }
+  .carousel-inner img:hover {
+    transform: scale(1.02);
+  }
+  .modal-content {
+    backdrop-filter: blur(8px);
+    animation: zoomFade 0.3s ease-out;
+  }
+  
+  
+  @keyframes zoomFade {
+    from {
+      transform: scale(0.95);
+      opacity: 0;
+    }
+    to {
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
+  
