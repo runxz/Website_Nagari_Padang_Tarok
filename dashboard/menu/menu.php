@@ -34,7 +34,17 @@ include '../header.php';
         <?php while ($row = $result->fetch_assoc()): ?>
           <tr>
             <td><?= htmlspecialchars($row['nama_menu']) ?></td>
-            <td><?= $row['parent_id'] ?: '-' ?></td>
+            <td>
+  <?php
+    if ($row['parent_id']) {
+      $parent = $conn->query("SELECT nama_menu FROM menus WHERE id = {$row['parent_id']}")->fetch_assoc();
+      echo htmlspecialchars($parent['nama_menu']);
+    } else {
+      echo '-';
+    }
+  ?>
+</td>
+
             <td><?= htmlspecialchars($row['url']) ?></td>
             <td><?= (int)$row['urutan'] ?></td>
             <td>

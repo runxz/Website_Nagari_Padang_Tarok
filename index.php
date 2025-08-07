@@ -231,3 +231,4 @@ document.getElementById('modalPengumuman').addEventListener('show.bs.modal', fun
 
 
 <?php include 'footer.php'; ?>
+</div>
