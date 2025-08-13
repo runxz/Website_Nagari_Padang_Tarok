@@ -29,8 +29,10 @@ document.querySelector(".carousel-nav.right").addEventListener("click", () => {
   });
 </script>
 
-</body>
 <footer>
     <hr>
     <p>&copy; <?= date('Y') ?> Sistem Informasi Nagari</p>
 </footer>
+</div>
+</body>
+

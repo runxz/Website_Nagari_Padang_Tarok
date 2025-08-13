@@ -14,7 +14,7 @@ if (!$menu) {
 $konten = $conn->query("SELECT * FROM contents WHERE menu_id = {$menu['id']} ORDER BY created_at DESC");
 ?>
 
-<div class="container mt-4 mb-5" style="max-width: 850px;">
+<div class="container mt-4 mb-5" >
   <h2 class="mb-4 section-title"><?= htmlspecialchars($menu['nama_menu']) ?></h2>
 
   <?php if ($konten->num_rows == 0): ?>

@@ -19,3 +19,26 @@ body {
   color: #b30000;
   margin-bottom: 0.5rem;
 }
+.container {
+  width: 100%;
+  max-width: 1140px;
+  padding-left: 15px;
+  padding-right: 15px;
+  margin: auto;
+  background-color: transparent;
+}
+.container.card-style {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  padding: 20px;
+}
+.modal-content {
+  background: transparent;
+  border: none;
+}
+.modal-body {
+  background: rgba(0,0,0,0.75);
+  border-radius: 1rem;
+  color: white;
+}

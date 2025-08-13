@@ -37,7 +37,7 @@ include '../header.php';
       <div class="card shadow-sm">
         <div class="card-body">
           <h5 class="card-title">Kelola Artikel & Pengumuman</h5>
-          <a href="../konten/post.php" class="btn btn-outline-info">Kelola Postingan</a>
+          <a href="../konten/post.php" class="btn btn-outline-info">Kelola artikel dan pengumuman</a>
         </div>
       </div>
     </div>
@@ -56,7 +56,7 @@ include '../header.php';
       <div class="card shadow-sm">
         <div class="card-body">
           <h5 class="card-title">Kelola Aparatur</h5>
-          <a href="./aparatur.php" class="btn btn-outline-primary">Kelola Menu</a>
+          <a href="./aparatur.php" class="btn btn-outline-primary">Kelola Aparatur</a>
         </div>
       </div>
     </div>

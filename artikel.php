@@ -15,7 +15,7 @@ if (!$data) {
 include 'header.php';
 ?>
 
-<div class="container mt-4 mb-5" style="max-width: 850px;">
+<div class="container mt-4 mb-5" >
   <div class="card border-0 shadow-sm">
     <div class="card-body">
       <h2 class="mb-1"><?= htmlspecialchars($data['judul']) ?></h2>
